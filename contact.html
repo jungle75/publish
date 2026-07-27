@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이루다컴 | 솔루션 문의하기</title>
+  <meta name="description" content="이루다컴 솔루션 도입 문의를 남겨주세요." />
+
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/root.css" />
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+<body>
+
+  <!-- ============ Header ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo"><img src="assets/logo.png" alt="이루다컴 iRUDA.com" /></a>
+      <nav class="header__nav">
+        <a href="about.html">IRUDACOM</a>
+        <a href="solution.html">Solution</a>
+        <a href="business.html">Business</a>
+        <a href="news.html">IRUM News</a>
+      </nav>
+      <a href="contact.html" class="btn btn--primary header__cta">문의하기</a>
+      <button type="button" class="header__toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav"><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== Mobile GNB ===== -->
+  <div class="mnav-overlay" data-nav-close hidden></div>
+  <nav class="mnav" id="mobileNav" aria-label="모바일 메뉴" aria-hidden="true">
+    <div class="mnav__head">
+      <a href="index.html" class="mnav__logo"><img src="assets/logo.png" alt="이루다컴 iRUDA.com" /></a>
+      <button type="button" class="mnav__close" aria-label="메뉴 닫기" data-nav-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <ul class="mnav__list">
+      <li><a href="about.html">IRUDACOM</a></li>
+      <li><a href="solution.html">Solution</a></li>
+      <li><a href="business.html">Business</a></li>
+      <li><a href="news.html">IRUM News</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn--primary mnav__cta">문의하기</a>
+  </nav>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <!-- 페이지 헤드라인 -->
+        <header class="contact-head">
+          <h1 class="contact-head__title">솔루션 문의하기</h1>
+          <p class="contact-head__desc">이루다컴의 최신 소식과 공지사항을 확인하세요.</p>
+        </header>
+      </div>
+
+      <form class="container--form" style="margin-top:60px" onsubmit="return false;">
+
+        <!-- ===== 기업정보 ===== -->
+        <fieldset class="form-block">
+          <legend class="sr-only">기업정보</legend>
+          <p class="form-block__title">기업정보</p>
+
+          <div class="form-block__body">
+            <div class="form-row">
+              <div class="field">
+                <label class="field__label" for="f-name">이름<span class="field__req" aria-hidden="true">*</span></label>
+                <span class="field__control"><input type="text" id="f-name" class="input" placeholder="이름을 입력해 주세요." required /></span>
+              </div>
+              <div class="field">
+                <label class="field__label" for="f-rank">직급<span class="field__req" aria-hidden="true">*</span></label>
+                <span class="field__control"><input type="text" id="f-rank" class="input" placeholder="직급을 입력해 주세요." required /></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label class="field__label" for="f-company">회사명<span class="field__req" aria-hidden="true">*</span></label>
+                <span class="field__control"><input type="text" id="f-company" class="input" placeholder="회사명을 입력해 주세요." required /></span>
+              </div>
+              <div class="field">
+                <label class="field__label" for="f-region">지역<span class="field__req" aria-hidden="true">*</span></label>
+                <span class="field__control"><input type="text" id="f-region" class="input" placeholder="지역을 입력해 주세요." required /></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label class="field__label" for="f-email">이메일<span class="field__req" aria-hidden="true">*</span></label>
+                <span class="field__control"><input type="email" id="f-email" class="input" placeholder="이메일을 입력해 주세요." required /></span>
+              </div>
+              <div class="field">
+                <label class="field__label" for="f-tel">연락처<span class="field__req" aria-hidden="true">*</span></label>
+                <span class="field__control"><input type="tel" id="f-tel" class="input" placeholder="연락처를 입력해 주세요." required /></span>
+              </div>
+            </div>
+
+            <div class="form-row form-row--full">
+              <div class="field field--textarea">
+                <label class="field__label" for="f-message">문의내용<span class="field__req" aria-hidden="true">*</span></label>
+                <span class="field__control"><textarea id="f-message" class="textarea" placeholder="문의내용을 입력해 주세요." required></textarea></span>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- ===== 동의 ===== -->
+        <fieldset class="form-block">
+          <legend class="sr-only">개인정보처리방침 및 광고성 수신 동의 안내</legend>
+          <p class="form-block__title">개인정보처리방침 및 광고성 수신 동의 안내</p>
+
+          <div class="form-block__body">
+            <div class="agree">
+              <label class="agree__check">
+                <input type="checkbox" required />
+                <span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 10 17 19 7"/></svg></span>
+                개인정보 처리방침 동의 (필수)
+              </label>
+              <a href="#" class="agree__link">전문보기</a>
+            </div>
+
+            <div class="agree">
+              <label class="agree__check">
+                <input type="checkbox" />
+                <span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 10 17 19 7"/></svg></span>
+                광고성 정보 수신 동의
+              </label>
+              <a href="#" class="agree__link">전문보기</a>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- ===== 등록 ===== -->
+        <div class="form-actions">
+          <button type="submit" class="btn-submit">등록</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__logo"><img src="assets/logo.png" alt="이루다컴 iRUDA.com" /></span>
+      <div class="footer__info">
+        <span>상호명 : (주)이루다컴</span><span class="sep">|</span>
+        <span>대표 : 유신보</span><span class="sep">|</span>
+        <span>사업자등록정보 : 119-86-77618</span>
+        <br />
+        <span>주소 : 서울 금천구 가산디지털1로 30 에이스 하이엔드타워 10차 901-1호</span><span class="sep">|</span>
+        <span>TEL : 02-2622-8167</span><span class="sep">|</span>
+        <span>FAX : 02-2622-8169</span>
+        <span class="footer__copy">© IRUDACOM. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>

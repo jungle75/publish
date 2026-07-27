@@ -1,0 +1,168 @@
+// =============================================================
+// common.scss  →  css/common.css
+// 공통 컴포넌트 : 버튼 / 섹션 헤더 / 아이콘 / 카드
+// =============================================================
+@use 'variables' as v;
+@use 'mixins' as m;
+
+// ---------- 버튼 ----------
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: var(--fs-b02);
+  line-height: 1.4;
+  font-weight: 600;
+  padding: 8px 24px;
+  border-radius: var(--radius-pill);
+  transition: background var(--transition-base), color var(--transition-base),
+              border-color var(--transition-base);
+
+  &--primary {
+    background: var(--navy-700);
+    color: var(--text-inverse);
+    &:hover { background: var(--navy-500); }
+  }
+
+  &--ghost {
+    background: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--gray-200);
+    &:hover { border-color: var(--navy-500); color: var(--navy-500); }
+  }
+}
+
+// ---------- 원형 화살표 버튼 ----------
+.btn-circle {
+  @include m.flex-center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--gray-50);
+  color: var(--navy-700);
+  transition: background var(--transition-base), color var(--transition-base), transform var(--transition-base);
+
+  &:hover { background: var(--navy-500); color: #fff; transform: translateX(4px); }
+
+  svg { width: 24px; height: 24px; }
+  @include m.respond(mobile) { width: 48px; height: 48px; }
+}
+
+// ---------- 섹션 헤더 ----------
+.section-head {
+  &__title {
+    font-size: var(--fs-sec);
+    line-height: var(--lh-sec);
+    font-weight: 700;
+    color: var(--text-primary);
+    @include m.respond(mobile) { font-size: 34px; }
+  }
+
+  &__subtitle {
+    margin-top: 8px;
+    font-size: var(--fs-sh08);
+    line-height: var(--lh-sh08);
+    font-weight: 400;
+    color: var(--text-secondary);
+  }
+
+  &--center { text-align: center; }
+}
+
+// ---------- 아이콘 래퍼 ----------
+.icon-wrap {
+  @include m.flex-center;
+  flex-shrink: 0;
+
+  // navy 사각형 (사업영역)
+  &--square {
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+    background: var(--navy-500);
+    color: #fff;
+    svg { width: 44px; height: 44px; }
+  }
+
+  // 흰 원형 (복리후생)
+  &--circle {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--gray-0);
+    color: var(--navy-500);
+    svg { width: 34px; height: 34px; }
+  }
+}
+
+// ---------- 카드 기본 ----------
+.card {
+  background: var(--gray-0);
+  border-radius: var(--radius-lg);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+
+  &--soft   { background: var(--navy-50); }
+  &--navy   { background: var(--navy-500); color: var(--text-inverse); }
+  &--shadow { box-shadow: var(--shadow-card); }
+  &--hover:hover { transform: translateY(-6px); box-shadow: var(--shadow-card); }
+}
+
+// =========================================================
+// 탭 (솔루션 / 뉴스 공통)
+// =========================================================
+.tabs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 8px;
+  margin-inline: auto;
+  width: fit-content;
+  max-width: 100%;
+  background: var(--gray-0);
+  border-radius: 50px;
+  filter: drop-shadow(0 0 7.5px rgba(8, 87, 181, 0.3));
+
+  @include m.respond(tablet) { flex-wrap: wrap; justify-content: center; border-radius: 36px; }
+
+  &.type2 {
+    background-color: var(--gray-50);
+    filter: none;
+  }
+  &__item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 20px;
+    border-radius: 50px;
+    font-size: var(--fs-sh06);
+    line-height: var(--lh-sh06);
+    font-weight: 700;
+    color: var(--text-quaternary);
+    white-space: nowrap;
+    transition: background var(--transition-base), color var(--transition-base);
+
+    &:hover { color: var(--navy-500); }
+
+    &.is-active {
+      background: var(--navy-500);
+      color: var(--text-inverse);
+    }
+
+    @include m.respond(mobile) { padding: 10px 14px; font-size: 15px; }
+  }
+}
+
+// =========================================================
+// 말줄임 (Text Truncation) 유틸리티
+//  - .ellipsis        : 한 줄 말줄임
+//  - .line-clamp-2~4  : 여러 줄(2줄 이상) 말줄임
+//  - data-line 속성으로 줄 수 커스텀 : <p class="line-clamp" style="--line:2">
+// =========================================================
+.ellipsis { @include m.ellipsis; }
+
+.line-clamp   { @include m.line-clamp(var(--line, 2)); } // --line 변수로 조절
+.line-clamp-2 { @include m.line-clamp(2); }
+.line-clamp-3 { @include m.line-clamp(3); }
+.line-clamp-4 { @include m.line-clamp(4); }

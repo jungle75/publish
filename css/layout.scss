@@ -1,0 +1,196 @@
+// =============================================================
+// layout.scss  →  css/layout.css
+// 레이아웃 : 컨테이너 / 헤더(GNB) / 푸터 / 섹션 골격
+// =============================================================
+@use 'variables' as v;
+@use 'mixins' as m;
+
+.container { @include m.container; }
+
+.section {
+  padding-block: 96px;
+  @include m.respond(tablet) { padding-block: 72px; }
+  @include m.respond(mobile) { padding-block: 56px; }
+}
+
+// =========================================================
+// Header (GNB)
+// =========================================================
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: var(--header-height);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--gray-100);
+
+  &__inner {
+    @include m.container(v.$container-max-header);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__logo {
+    display: inline-flex;
+    align-items: center;
+    img { height: 26px; width: auto; }
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: 44px;
+    @include m.respond(tablet) { gap: 28px; }
+    @include m.respond(mobile) { display: none; }
+  }
+
+  &__nav a {
+    font-size: var(--fs-b02);
+    font-weight: 500;
+    color: var(--text-secondary);
+    &:hover { color: var(--navy-700); }
+  }
+
+  &__cta { @include m.respond(mobile) { display: none; } }
+
+  &__toggle {
+    display: none;
+    width: 28px; height: 28px;
+    position: relative;
+    @include m.respond(mobile) { display: block; }
+
+    span, &::before, &::after {
+      content: '';
+      position: absolute;
+      left: 2px; right: 2px;
+      height: 2px;
+      background: var(--text-primary);
+      border-radius: 2px;
+    }
+    span { top: 13px; }
+    &::before { top: 6px; }
+    &::after  { bottom: 6px; }
+  }
+}
+
+// =========================================================
+// Mobile GNB (드로어)
+// =========================================================
+.mnav-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(2, 39, 83, 0.45);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-base), visibility var(--transition-base);
+
+  &.is-open { opacity: 1; visibility: visible; }
+}
+
+.mnav {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 210;
+  display: flex;
+  flex-direction: column;
+  width: 78%;
+  max-width: 320px;
+  height: 100%;
+  padding: 20px;
+  background: var(--gray-0);
+  box-shadow: -8px 0 24px rgba(2, 39, 83, 0.12);
+  transform: translateX(100%);
+  transition: transform var(--transition-base);
+  overflow-y: auto;
+
+  &.is-open { transform: translateX(0); }
+
+  &__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: var(--header-height);
+    margin: -20px -20px 8px;
+    padding-inline: 20px;
+    border-bottom: 1px solid var(--gray-100);
+  }
+
+  &__logo {
+    display: inline-flex;
+    align-items: center;
+    img { height: 26px; width: auto; }
+  }
+
+  &__close {
+    @include m.flex-center;
+    width: 40px; height: 40px;
+    margin-right: -8px;
+    color: var(--text-primary);
+    svg { width: 24px; height: 24px; }
+  }
+
+  &__list {
+    list-style: none;
+    margin: 8px 0 0;
+    padding: 0;
+
+    a {
+      display: block;
+      padding: 16px 4px;
+      font-size: var(--fs-sh08);
+      font-weight: 600;
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--gray-50);
+      &:hover { color: var(--navy-500); }
+    }
+  }
+
+  &__cta {
+    margin-top: auto;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (min-width: 769px) {
+  .mnav,
+  .mnav-overlay { display: none; }
+}
+
+// =========================================================
+// Footer
+// =========================================================
+.footer {
+  background: var(--gray-50);
+  border-top: 1px solid var(--gray-100);
+  padding-block: 32px;
+
+  &__inner {
+    @include m.container;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    @include m.respond(mobile) { flex-direction: column; align-items: flex-start; gap: 16px; }
+  }
+
+  &__logo {
+    flex-shrink: 0;
+    img { height: 24px; width: auto; }
+  }
+
+  &__info {
+    font-size: var(--fs-b04);
+    line-height: 1.9;
+    color: var(--text-tertiary);
+    span { white-space: nowrap; }
+    .sep { margin-inline: 10px; color: var(--gray-200); }
+    @include m.respond(mobile) { .sep { margin-inline: 6px; } }
+  }
+
+  &__copy { display: block; margin-top: 4px; color: var(--text-quaternary); }
+}

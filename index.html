@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이루다컴 | Make IT Happen</title>
+  <meta name="description" content="고객의 비전을 현실로 - MRO·SRM·CRM·전자계약·물류 분야의 통합 IT 솔루션을 구축·운영하는 IT 전문기업 이루다컴" />
+
+  <!-- CSS : reset → root(토큰·폰트) → main(메인 전용) -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/root.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- ============ Header ============ -->
+  <header class="main-header" id="mainHeader">
+    <a href="index.html" class="logo">iRUDA<em>com</em><span class="dot">.</span></a>
+    <nav class="main-nav">
+      <a href="about.html">IRUDACOM</a>
+      <a href="solution.html">Solution</a>
+      <a href="business.html">Business</a>
+      <a href="news.html">IRUM News</a>
+    </nav>
+    <a class="main-cta" href="contact.html">문의하기</a>
+    <button type="button" class="main-header__toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav"><span></span></button>
+  </header>
+
+  <!-- ===== Mobile GNB ===== -->
+  <div class="mnav-overlay" data-nav-close hidden></div>
+  <nav class="mnav" id="mobileNav" aria-label="모바일 메뉴" aria-hidden="true">
+    <div class="mnav__head">
+      <a href="index.html" class="mnav__logo">iRUDA<em>com</em><span class="dot">.</span></a>
+      <button type="button" class="mnav__close" aria-label="메뉴 닫기" data-nav-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <ul class="mnav__list">
+      <li><a href="about.html">IRUDACOM</a></li>
+      <li><a href="solution.html">Solution</a></li>
+      <li><a href="business.html">Business</a></li>
+      <li><a href="news.html">IRUM News</a></li>
+    </ul>
+    <a href="contact.html" class="mnav__cta">문의하기</a>
+  </nav>
+
+  <!-- ============ Hero : 풀스크린 키비주얼 + 4종 카피 롤링 ============ -->
+  <section class="hero" aria-label="메인 히어로">
+    <canvas id="grid-canvas"></canvas>
+
+    <div class="cube-field" id="cubeField">
+      <div class="halo" style="left:58%;top:26%;width:560px;height:560px;"></div>
+
+      <div class="cube main" style="--s:190px;left:63%;top:30%;animation-delay:0s;">
+        <div class="cube-inner">
+          <i class="f"></i><i class="b"></i><i class="r"></i><i class="l"></i><i class="t"></i><i class="d"></i>
+          <span class="brand">iRUDAcom</span>
+        </div>
+      </div>
+      <div class="cube" style="--s:90px;left:50%;top:14%;animation-delay:-2s;">
+        <div class="cube-inner"><i class="f"></i><i class="b"></i><i class="r"></i><i class="l"></i><i class="t"></i><i class="d"></i></div>
+      </div>
+      <div class="cube" style="--s:70px;left:83%;top:12%;animation-delay:-4s;">
+        <div class="cube-inner"><i class="f"></i><i class="b"></i><i class="r"></i><i class="l"></i><i class="t"></i><i class="d"></i></div>
+      </div>
+      <div class="cube" style="--s:110px;left:87%;top:46%;animation-delay:-1s;">
+        <div class="cube-inner"><i class="f"></i><i class="b"></i><i class="r"></i><i class="l"></i><i class="t"></i><i class="d"></i></div>
+      </div>
+      <div class="cube" style="--s:80px;left:55%;top:66%;animation-delay:-3.2s;">
+        <div class="cube-inner"><i class="f"></i><i class="b"></i><i class="r"></i><i class="l"></i><i class="t"></i><i class="d"></i></div>
+      </div>
+      <div class="cube" style="--s:56px;left:74%;top:74%;animation-delay:-5s;">
+        <div class="cube-inner"><i class="f"></i><i class="b"></i><i class="r"></i><i class="l"></i><i class="t"></i><i class="d"></i></div>
+      </div>
+    </div>
+
+    <div class="hero-scrim"></div>
+
+    <div class="hero-copy" id="heroCopy">
+      <div class="hero-slide is-active">
+        <p class="eyebrow">IT를 실현하다</p>
+        <h1>Make IT Happen</h1>
+        <p class="sub">고객의 비전을 현실로</p>
+      </div>
+      <div class="hero-slide">
+        <p class="eyebrow">기술과 비즈니스를 잇다</p>
+        <h1>기술로 이루다,<br />혁신을 연결하다</h1>
+        <p class="sub">Connect Technology,<br />Create Innovation</p>
+      </div>
+      <div class="hero-slide">
+        <p class="eyebrow">큰 뜻을 품다!</p>
+        <h1>기업의 내일을<br />기술로 이루다</h1>
+        <p class="sub">“기대 그 이상의 가치 창조” 큰 뜻을 위해 함께 갑니다<br />㈜이루다컴</p>
+      </div>
+      <div class="hero-slide">
+        <p class="eyebrow">복잡한 업무를 명확하게</p>
+        <h1>복잡한 비즈니스를<br />단순한 시스템으로</h1>
+        <p class="sub">효율적인 시스템이 성과를 만듭니다</p>
+      </div>
+    </div>
+
+    <div class="indicator" id="dots">
+      <span class="on"></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="scroll-hint">Scroll</div>
+  </section>
+
+  <!-- ============ dark → light bridge ============ -->
+  <div class="bridge"></div>
+
+  <!-- ============ Company intro ============ -->
+  <section class="about">
+    <div class="glow"></div>
+    <div class="reveal"><span class="brand-mark">iRUDA<em>com</em><span class="dot">.</span></span></div>
+    <h2 class="reveal">주식회사 이루다컴은 2013년 설립 이후<br />
+      <strong>MRO, SRM, CRM, 전자계약 및 물류 분야</strong>의 시스템을<br />
+      구축·운영해 온 IT 전문기업입니다.</h2>
+    <div class="rule reveal"></div>
+    <p class="reveal">10년 이상의 사업 경험과 100여 개 고객사, 50여 건 이상의 프로젝트 수행 역량을 기반으로<br />
+      고객사의 구매·조달·물류 업무에 최적화된 통합 솔루션을 제공합니다.</p>
+    <p class="reveal">최근에는 SaaS 서비스와 AI Agent 기술을 접목하여 업무 효율화와 디지털 전환을 지원하며,<br />
+      고객 비즈니스 성장을 위한 실질적인 IT 파트너로 도약하고 있습니다.</p>
+  </section>
+
+  <!-- ============ Footer ============ -->
+  <footer class="main-footer">
+    <div class="logo-f">iRUDA<em>com</em></div>
+    <div class="info">
+      상호명 : (주)이루다컴<span class="sep">|</span>대표 : 유선보<span class="sep">|</span>사업자등록정보 : 119-86-77618<br />
+      주소 : 서울 금천구 가산디지털1로 30 에이스 하이엔드타워 10차 901-1호<span class="sep">|</span>TEL : 02-2622-8167<span class="sep">|</span>FAX : 02-2622-8169<br />
+      © IRUDACOM. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

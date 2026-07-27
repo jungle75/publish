@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이루다컴 | Solution - MRO·구매·영업·계약·물류 Total SCM</title>
+  <meta name="description" content="MRO·구매·영업·계약·물류 Total SCM 솔루션 - iRUM MRO / iRUM SRM" />
+
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/root.css" />
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/content.css" />
+  <link rel="stylesheet" href="css/solution.css" />
+</head>
+<body>
+
+  <!-- ============ Header ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo"><img src="assets/logo.png" alt="이루다컴 iRUDA.com" /></a>
+      <nav class="header__nav">
+        <a href="about.html">IRUDACOM</a>
+        <a href="solution.html" aria-current="page">Solution</a>
+        <a href="business.html">Business</a>
+        <a href="news.html">IRUM News</a>
+      </nav>
+      <a href="contact.html" class="btn btn--primary header__cta">문의하기</a>
+      <button type="button" class="header__toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav"><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== Mobile GNB ===== -->
+  <div class="mnav-overlay" data-nav-close hidden></div>
+  <nav class="mnav" id="mobileNav" aria-label="모바일 메뉴" aria-hidden="true">
+    <div class="mnav__head">
+      <a href="index.html" class="mnav__logo"><img src="assets/logo.png" alt="이루다컴 iRUDA.com" /></a>
+      <button type="button" class="mnav__close" aria-label="메뉴 닫기" data-nav-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <ul class="mnav__list">
+      <li><a href="about.html">IRUDACOM</a></li>
+      <li><a href="solution.html" aria-current="page">Solution</a></li>
+      <li><a href="business.html">Business</a></li>
+      <li><a href="news.html">IRUM News</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn--primary mnav__cta">문의하기</a>
+  </nav>
+
+  <main>
+    <!-- ============ Sub Hero (공통) ============ -->
+    <section class="sol-hero">
+      <div class="sol-hero__box">
+        <div class="sol-hero__inner">
+          <h1 class="sol-hero__title">MRO·구매·영업·계약·물류<br />Total SCM 솔루션</h1>
+          <p class="sol-hero__desc">
+            Agentic AI 기반 자동화에서 자율화로.<br />
+            MRO·SRM·CRM·Sign·Logistics&amp;Billing을 하나의 클라우드에서 연결해<br />
+            업무 효율성과 생산성의 새로운 표준을 제시합니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 솔루션 탭 ============ -->
+    <section class="section" style="padding-bottom:0">
+      <div class="container">
+        <div class="tabs" role="tablist" aria-label="솔루션 선택">
+          <button type="button" class="tabs__item is-active" role="tab" aria-selected="true" data-target="panel-mro">iRUM-MRO</button>
+          <button type="button" class="tabs__item" role="tab" aria-selected="false" data-target="panel-srm">iRUM-SRM</button>
+          <button type="button" class="tabs__item" role="tab" aria-selected="false" data-target="panel-crm">iRUM-CRM</button>
+          <button type="button" class="tabs__item" role="tab" aria-selected="false" data-target="panel-sign">iRUM-Sign</button>
+          <button type="button" class="tabs__item" role="tab" aria-selected="false" data-target="panel-lnb">Logistics &amp; Billing</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================== -->
+    <!-- ================= PANEL : iRUM MRO ================= -->
+    <!-- ==================================================== -->
+    <div class="sol-panel is-active" id="panel-mro" role="tabpanel">
+
+      <section class="section">
+        <div class="container">
+          <div class="sol-intro" style="margin-top:0">
+            <p class="sol-intro__name">iRUM MRO</p>
+            <h2 class="sol-intro__sub">통합구매 / 운영관리 시스템</h2>
+            <p class="sol-intro__desc">
+              실시간 트랜잭션과 연동을 기반으로 구매의 모든 흐름을 단일 시스템에서 관리하는 통합구매·운영관리 시스템입니다.<br />
+              카탈로그 기반 구매요청으로 누구나 쉽게 구매를 요청하고, AI 예측발주로 재고와 비용을 동시에 최적화합니다.
+            </p>
+          </div>
+
+          <div class="sol-spec">
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">대상 · 사용자</h3>
+              <div class="sol-spec__chips">
+                <span class="chip">구매·현업 담당자</span>
+                <span class="chip">자재·설비 관리자</span>
+              </div>
+            </div>
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">연동시스템</h3>
+              <div class="sol-spec__chips">
+                <span class="chip">ERP</span><span class="chip">HR</span><span class="chip">WMS</span>
+              </div>
+            </div>
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">제공 방식</h3>
+              <div class="sol-spec__chips">
+                <span class="chip chip--stack">On-Premise<span class="chip__sub">구축형 라이선스</span></span>
+                <span class="chip chip--stack">SaaS<span class="chip__sub">월구독형</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="sol-tinted">
+        <!-- 주요 기능 -->
+        <section class="section feature">
+          <div class="container">
+            <h2 class="sol-title">주요 기능</h2>
+            <div class="feature__grid">
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 16v-3"/><path d="M12 16v-6"/><path d="M16 16v-4"/><polyline points="8 9.5 11 6.5 13.5 9 17 5.5"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">통합구매/<br />운영관리 시스템</h3>
+                  <p class="feature-card__body">실시간 트랜잭션과 연동으로 구매의 모든 흐름을 하나의 시스템에서 관리 (All-in-one Process)</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">소싱 인프라</h3>
+                  <p class="feature-card__body">카테고리별 체계적 구매와 핵심 상품 재고 운영으로 안정적 공급망 구축</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.2 15.9A10 10 0 1 1 8.1 2.8"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">전략적 구매</h3>
+                  <p class="feature-card__body">구매 데이터 기반 의사결정 지원, 대량구매·계약 기반 원가 절감 실현</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">맞춤형 MRO 서비스</h3>
+                  <p class="feature-card__body">납기·품질·커뮤니케이션 등 고객 밀착형으로 맞춤 서비스 제공</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="process">
+              <div class="process__label">프로세스</div>
+              <span class="process__line"></span>
+              <div class="process__steps">
+                <div class="process-step"><span class="process-step__num">01</span><span class="process-step__label">카탈로그</span></div>
+                <div class="process-step"><span class="process-step__num">02</span><span class="process-step__label">주문</span></div>
+                <div class="process-step"><span class="process-step__num">03</span><span class="process-step__label">예산</span></div>
+                <div class="process-step"><span class="process-step__num">04</span><span class="process-step__label">발주</span></div>
+                <div class="process-step"><span class="process-step__num">05</span><span class="process-step__label">정산</span></div>
+                <div class="process-step"><span class="process-step__num">06</span><span class="process-step__label">검수</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 도입 효과 -->
+        <section class="section effect">
+          <div class="container">
+            <h2 class="sol-title">도입 효과</h2>
+            <div class="effect__grid">
+              <div class="effect__item"><p class="effect__num">-30%</p><p class="effect__label">구매 비용 절감</p></div>
+              <span class="effect__divider"></span>
+              <div class="effect__item"><p class="effect__num">-15%</p><p class="effect__label">조달 비용 절감</p></div>
+              <span class="effect__divider"></span>
+              <div class="effect__item"><p class="effect__num">-30%</p><p class="effect__label">관리 비용 절감</p></div>
+              <span class="effect__divider"></span>
+              <div class="effect__item"><p class="effect__num">-20%</p><p class="effect__label">프로세스 단축</p></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 시스템 구성 -->
+        <section class="section sysmap">
+          <div class="container">
+            <h2 class="sol-title">시스템 구성</h2>
+            <div class="sysmap__grid">
+              <div class="sysmap__col">
+                <div class="sysmap__head">고객 포털</div>
+                <ul class="sysmap__body"><li>상품검색</li><li>장바구니</li><li>주문조회</li><li>입고/정산조회</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">공급사 포털</div>
+                <ul class="sysmap__body"><li>정산관리</li><li>주문/발주관리</li><li>배송관리</li><li>견적/입찰</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">구매 BOS</div>
+                <ul class="sysmap__body"><li>상품관리</li><li>가격관리</li><li>주문관리</li><li>정산관리</li><li>입찰/견적</li><li>예산관리</li><li>Admin</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">Interface</div>
+                <ul class="sysmap__body"><li>ERP/회계</li><li>WMS/TMS</li><li>세금계산서</li><li>PG</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">AI Agent</div>
+                <ul class="sysmap__body"><li>예측발주/자동PO</li><li>대체품 추천</li><li>이상단가 탐지</li></ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" style="padding-top:0">
+          <div class="container sol-cta">
+            <p class="sol-cta__text">기업 운영 구조에 맞는<br />MRO·SRM·CRM 조합을 함께 설계합니다.</p>
+            <a href="#contact" class="sol-cta__btn">문의하기</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- ================= PANEL : iRUM SRM ================= -->
+    <!-- ==================================================== -->
+    <div class="sol-panel" id="panel-srm" role="tabpanel">
+
+      <section class="section">
+        <div class="container">
+          <div class="sol-intro" style="margin-top:0">
+            <p class="sol-intro__name">iRUM SRM</p>
+            <h2 class="sol-intro__sub">통합 구매관리 시스템</h2>
+            <p class="sol-intro__desc">
+              구매요청·입찰·계약·발주·검수까지 표준화된 프로세스를 하나의 시스템에서 운영합니다.<br />
+              구매사와 공급사가 연결된 통합 구매관리 시스템으로, 고객사 Needs에 따라 On-Premise와 SaaS(iRum Cloud)로 유연하게 제공합니다.
+            </p>
+          </div>
+
+          <div class="sol-spec">
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">대상 · 사용자</h3>
+              <div class="sol-spec__chips">
+                <span class="chip">구매·공급사 관리</span>
+                <span class="chip">협력사 담당자</span>
+              </div>
+            </div>
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">연동시스템</h3>
+              <div class="sol-spec__chips">
+                <span class="chip">ERP</span><span class="chip">HR</span><span class="chip">GW</span><span class="chip">WMS</span>
+              </div>
+            </div>
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">제공 방식</h3>
+              <div class="sol-spec__chips">
+                <span class="chip chip--stack">On-Premise<span class="chip__sub">구축형 라이선스</span></span>
+                <span class="chip chip--stack">SaaS<span class="chip__sub">월구독형 · 2026.09 예정</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="sol-tinted">
+        <!-- 주요 기능 -->
+        <section class="section feature">
+          <div class="container">
+            <h2 class="sol-title">주요 기능</h2>
+            <div class="feature__grid">
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 16v-3"/><path d="M12 16v-6"/><path d="M16 16v-4"/><polyline points="8 9.5 11 6.5 13.5 9 17 5.5"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">통합구매/<br />관리 시스템</h3>
+                  <p class="feature-card__body">구매요청부터 검수까지 전 과정을 하나의 시스템에서 통합 관리, 실시간 구매업무 모니터링</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 12 12 17 22 12"/><polyline points="2 17 12 22 22 17"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">소싱 다양성</h3>
+                  <p class="feature-card__body">다양한 입찰 유형과 온라인 입찰 평가, Multi-round 진행으로 입찰 경쟁력 확보</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15.5 12.5"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">강력한 전자계약</h3>
+                  <p class="feature-card__body">공동인증서 기반 전자계약과 RAG 활용 계약 기능으로 계약 전체 Cycle 관리</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20"/><path d="M3 3v11a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V3"/><path d="M12 16v5"/><path d="M8.5 21h7"/><polyline points="8 11 11 8 13.5 10.5 16.5 6.5"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">간편한 공급사 관리</h3>
+                  <p class="feature-card__body">신규 공급사 초청·등록, 평가, 커뮤니케이션으로 효율적인 거래 지원</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="process">
+              <div class="process__label">프로세스</div>
+              <span class="process__line"></span>
+              <div class="process__steps">
+                <div class="process-step"><span class="process-step__num">01</span><span class="process-step__label">구매요청</span></div>
+                <div class="process-step"><span class="process-step__num">02</span><span class="process-step__label">입찰</span></div>
+                <div class="process-step"><span class="process-step__num">03</span><span class="process-step__label">계약</span></div>
+                <div class="process-step"><span class="process-step__num">04</span><span class="process-step__label">발주</span></div>
+                <div class="process-step"><span class="process-step__num">05</span><span class="process-step__label">검수</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 도입 효과 -->
+        <section class="section effect">
+          <div class="container">
+            <h2 class="sol-title">도입 효과</h2>
+            <div class="effect__grid">
+              <div class="effect__item"><p class="effect__num">+45%</p><p class="effect__label">데이터 활용도</p></div>
+              <span class="effect__divider"></span>
+              <div class="effect__item"><p class="effect__num">-50%</p><p class="effect__label">업무 소요시간</p></div>
+              <span class="effect__divider"></span>
+              <div class="effect__item"><p class="effect__num">100%</p><p class="effect__label">프로세스 표준화</p></div>
+              <span class="effect__divider"></span>
+              <div class="effect__item">
+                <p class="effect__num">3~10%↓</p>
+                <p class="effect__label">구매비용 절감</p>
+                <p class="effect__sub">(ROI +25%)</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 시스템 구성 -->
+        <section class="section sysmap">
+          <div class="container">
+            <h2 class="sol-title">시스템 구성</h2>
+            <div class="sysmap__grid sysmap__grid--4">
+              <div class="sysmap__col">
+                <div class="sysmap__head">구매사 포털</div>
+                <ul class="sysmap__body"><li>구매요청</li><li>입찰관리</li><li>계약관리</li><li>발주관리</li><li>검수관리</li><li>품목관리</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">공급사 포털</div>
+                <ul class="sysmap__body"><li>발주정보</li><li>납품계획</li><li>협업관리</li><li>공급사 평가</li><li>공급사 검색</li><li>초청/등록</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">Interface</div>
+                <ul class="sysmap__body"><li>ERP/회계</li><li>WMS/TMS</li><li>세금계산서</li><li>PG</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">AI Agent</div>
+                <ul class="sysmap__body"><li>예측발주/자동PO</li><li>대체품 추천</li><li>이상단가 탐지</li></ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" style="padding-top:0">
+          <div class="container sol-cta">
+            <p class="sol-cta__text">구매사와 공급사가 연결되는<br />표준 프로세스를 함께 설계합니다.</p>
+            <a href="#contact" class="sol-cta__btn">문의하기</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- ================= PANEL : iRUM CRM ================= -->
+    <!-- ==================================================== -->
+    <div class="sol-panel" id="panel-crm" role="tabpanel">
+
+      <section class="section">
+        <div class="container">
+          <div class="sol-intro" style="margin-top:0">
+            <p class="sol-intro__name">iRUM CRM</p>
+            <h2 class="sol-intro__sub">고객 관계 관리 시스템</h2>
+            <p class="sol-intro__desc">
+              고객정보·이력·접점 데이터를 단일 고객 뷰(SCV)로 통합하고, 리드 발굴부터 기회·계약·수금·VOC까지 영업 전 주기를 관리합니다.<br />
+              흩어진 고객 정보를 실행 가능한 자산으로 전환하는 전략적 투자입니다.
+            </p>
+          </div>
+
+          <div class="sol-spec">
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">대상 · 사용자</h3>
+              <div class="sol-spec__chips">
+                <span class="chip">영업·마케팅·CS</span>
+                <span class="chip">고객 관리 담당</span>
+              </div>
+            </div>
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">연동시스템</h3>
+              <div class="sol-spec__chips">
+                <span class="chip">ERP</span><span class="chip">GW (e-mail)</span><span class="chip">S&amp;OP·SRM</span>
+              </div>
+            </div>
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">제공 방식</h3>
+              <div class="sol-spec__chips">
+                <span class="chip chip--stack">On-Premise<span class="chip__sub">구축형 라이선스</span></span>
+                <span class="chip chip--stack">SaaS<span class="chip__sub">월구독형 · 2026.12 예정</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="sol-tinted">
+        <!-- 주요 기능 -->
+        <section class="section feature">
+          <div class="container">
+            <h2 class="sol-title">주요 기능</h2>
+            <div class="feature__grid">
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h6"/><polyline points="14 2 14 8 20 8"/><circle cx="16.5" cy="16.5" r="3.5"/><line x1="19.2" y1="19.2" x2="22" y2="22"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">고객 통합 관리</h3>
+                  <p class="feature-card__body">고객정보·이력·접점 데이터를 통합 관리하는 Single Customer View</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="21 3 21 9 15 9"/><path d="M21 9A9 9 0 0 0 5.6 5.6L3 8"/><polyline points="3 21 3 15 9 15"/><path d="M3 15a9 9 0 0 0 15.4 3.4L21 16"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">리드 / 기회 관리</h3>
+                  <p class="feature-card__body">영업 파이프라인 통합 관리, 리드 → 기회 → 계약 전환 자동화</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><circle cx="8" cy="10" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="10" r="1" fill="currentColor" stroke="none"/><circle cx="16" cy="10" r="1" fill="currentColor" stroke="none"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">고객 VOC 관리</h3>
+                  <p class="feature-card__body">고객 문의·클레임 통합 관리, 옴니채널 응대 지원</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.2 15.9A10 10 0 1 1 8.1 2.8"/><path d="M22 12A10 10 0 0 0 12 2v10z"/><line x1="12" y1="12" x2="18" y2="17"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">AI 기반 분석 / 자동화</h3>
+                  <p class="feature-card__body">리드 스코어링·이탈예측·다음 행동 추천으로 영업 활동 자동화</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="process">
+              <div class="process__label">프로세스</div>
+              <span class="process__line"></span>
+              <div class="process__steps">
+                <div class="process-step"><span class="process-step__num">01</span><span class="process-step__label">리드/기회</span></div>
+                <div class="process-step"><span class="process-step__num">02</span><span class="process-step__label">견적/입찰</span></div>
+                <div class="process-step"><span class="process-step__num">03</span><span class="process-step__label">계약/수익</span></div>
+                <div class="process-step"><span class="process-step__num">04</span><span class="process-step__label">청구/수금</span></div>
+                <div class="process-step"><span class="process-step__num">05</span><span class="process-step__label">VOC</span></div>
+                <div class="process-step"><span class="process-step__num">06</span><span class="process-step__label">모니터링</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 도입 효과 -->
+        <section class="section effect">
+          <div class="container">
+            <h2 class="sol-title">도입 효과</h2>
+            <div class="effect__grid">
+              <div class="effect__item"><p class="effect__num">+25%</p><p class="effect__label">계약 성사율</p></div>
+              <span class="effect__divider"></span>
+              <div class="effect__item">
+                <p class="effect__num">-30%</p>
+                <p class="effect__label">영업 리소스</p>
+                <p class="effect__sub">(생산성↑)</p>
+              </div>
+              <span class="effect__divider"></span>
+              <div class="effect__item"><p class="effect__num">+40%</p><p class="effect__label">협업 효율</p></div>
+              <span class="effect__divider"></span>
+              <div class="effect__item">
+                <p class="effect__num">상승</p>
+                <p class="effect__label">고객 유지율</p>
+                <p class="effect__sub">(이탈률 감소)</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 시스템 구성 -->
+        <section class="section sysmap">
+          <div class="container">
+            <h2 class="sol-title">시스템 구성</h2>
+            <div class="sysmap__grid sysmap__grid--4">
+              <div class="sysmap__col">
+                <div class="sysmap__head">업무 모듈</div>
+                <ul class="sysmap__body"><li>영업관리</li><li>고객관리</li><li>견적/입찰</li><li>계약/수금</li><li>수익/채권</li><li>대시보드</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">연계</div>
+                <ul class="sysmap__body"><li>ERP/회계</li><li>메일/메신저</li><li>전자서명</li><li>S&amp;OP·SRM</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">데이터/분석</div>
+                <ul class="sysmap__body"><li>단일고객뷰 SCV</li><li>매출예측</li><li>KPI 대시보드</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">AI / RAG</div>
+                <ul class="sysmap__body"><li>다음행동 추천</li><li>이탈예측</li><li>문서요약</li></ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" style="padding-top:0">
+          <div class="container sol-cta">
+            <p class="sol-cta__text">고객 데이터와 영업 흐름을 연결하는<br />CRM 체계를 함께 설계합니다.</p>
+            <a href="#contact" class="sol-cta__btn">문의하기</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- ================ PANEL : iRUM Sign ================= -->
+    <!-- ==================================================== -->
+    <div class="sol-panel" id="panel-sign" role="tabpanel">
+
+      <section class="section">
+        <div class="container">
+          <div class="sol-intro" style="margin-top:0">
+            <p class="sol-intro__name">iRUM Sign</p>
+            <h2 class="sol-intro__sub">전자계약 통합 플랫폼</h2>
+            <p class="sol-intro__desc">
+              모든 종류의 계약과 전자서명 업무를 단일 플랫폼에서 통합 관리하여 업무 효율화와 신뢰성 향상을 실현합니다.<br />
+              부서별로 분산된 계약을 일원화하고, 계약 수명주기 전반의 업무 수준을 상향 평준화합니다.
+            </p>
+          </div>
+
+          <div class="sol-spec">
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">대상 · 사용자</h3>
+              <div class="sol-spec__chips">
+                <span class="chip">총무·인사·구매·재무</span>
+                <span class="chip">계약 담당</span>
+                <span class="chip">외부 계약상대자</span>
+              </div>
+            </div>
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">연동시스템</h3>
+              <div class="sol-spec__chips">
+                <span class="chip">ERP/그룹웨어</span>
+                <span class="chip">인증/본인확인</span>
+                <span class="chip">외부 e-Sign</span>
+              </div>
+            </div>
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">제공 방식</h3>
+              <div class="sol-spec__chips">
+                <span class="chip chip--stack">On-Premise<span class="chip__sub">구축형 라이선스</span></span>
+                <span class="chip chip--stack">SaaS<span class="chip__sub">월구독형</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="sol-tinted">
+        <!-- 주요 기능 (2행 엇갈림 배치) -->
+        <section class="section feature">
+          <div class="container">
+            <h2 class="sol-title">주요 기능</h2>
+            <div class="feature__grid">
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M2 13h20"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">All Business</h3>
+                  <p class="feature-card__body">부서·업무·계약 유형 전반을 통합 수행, 유관 시스템 연계로 계약·서명 정보 통합 관리</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.8 2.8 0 0 1 4 4L7.5 20.5 2 22l1.5-5.5z"/><path d="M15 5l4 4"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">All e-Sign</h3>
+                  <p class="feature-card__body">공동인증서, 해외 전자서 (DocuSign 등), 국내 간편서명(PASS·카카오) 모두 지원</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">All User</h3>
+                  <p class="feature-card__body">친절한 가이드와 검색 기능으로 누구나 쉽게 사용</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">Completeness</h3>
+                  <p class="feature-card__body">관리 일원화·DB화·통합 View 제공으로 계약 정보의 Golden Source 확보</p>
+                </div>
+              </article>
+              
+              <div class="feature__spacer" aria-hidden="true"></div>
+
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/><polyline points="16.5 18.5 18.5 20.5 22 17"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">Speed &amp; Accuracy</h3>
+                  <p class="feature-card__body">수작업 제거, 리드타임 감소, 오류·누락 방지, Paperless 전환</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15.5 9.5"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">Compliance</h3>
+                  <p class="feature-card__body">규정·절차 준수, 공인 디지털 서명, 상태 모니터링·승인/결재 보장</p>
+                </div>
+              </article>              
+
+              <div class="feature__spacer" aria-hidden="true"></div>
+            </div>
+
+            <div class="process">
+              <div class="process__label">프로세스</div>
+              <span class="process__line"></span>
+              <div class="process__steps">
+                <div class="process-step"><span class="process-step__num">01</span><span class="process-step__label">템플릿</span></div>
+                <div class="process-step"><span class="process-step__num">02</span><span class="process-step__label">계약검토</span></div>
+                <div class="process-step"><span class="process-step__num">03</span><span class="process-step__label">전자서명</span></div>
+                <div class="process-step"><span class="process-step__num">04</span><span class="process-step__label">날인</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 도입 효과 -->
+        <section class="section effect">
+          <div class="container">
+            <h2 class="sol-title">도입 효과</h2>
+            <div class="effect__grid">
+              <div class="effect__item">
+                <p class="effect__num">단축</p>
+                <p class="effect__label">계약 리드타임</p>
+                <p class="effect__sub">(Paperless)</p>
+              </div>
+              <span class="effect__divider"></span>
+              <div class="effect__item"><p class="effect__num">방지</p><p class="effect__label">수작업 오류·누락</p></div>
+              <span class="effect__divider"></span>
+              <div class="effect__item"><p class="effect__num">준수</p><p class="effect__label">규정·절차 / 공인 서명</p></div>
+              <span class="effect__divider"></span>
+              <div class="effect__item">
+                <p class="effect__num">자산화</p>
+                <p class="effect__label">계약정보 관리</p>
+                <p class="effect__sub">(Golden Source)</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 시스템 구성 -->
+        <section class="section sysmap">
+          <div class="container">
+            <h2 class="sol-title">시스템 구성</h2>
+            <div class="sysmap__grid sysmap__grid--4">
+              <div class="sysmap__col">
+                <div class="sysmap__head">계약 유형</div>
+                <ul class="sysmap__body"><li>국내 계약</li><li>해외 계약</li><li>간편 서명</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">서명 방식</div>
+                <ul class="sysmap__body"><li>공동인증서</li><li>해외 전자서명</li><li>국내 간편서명</li><li>본인확인</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">legacy 연동</div>
+                <ul class="sysmap__body"><li>ERP/그룹웨어</li><li>인증/본인확인</li><li>알림/메시징</li><li>외부 e-Sign</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">관리/거버넌스</div>
+                <ul class="sysmap__body"><li>권한/역할</li><li>감사 로그</li><li>암호화/무결성</li><li>보관/파기</li></ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" style="padding-top:0">
+          <div class="container sol-cta">
+            <p class="sol-cta__text">계약 수명주기를 통합 관리하는<br />전자계약 체계를 함께 설계합니다.</p>
+            <a href="#contact" class="sol-cta__btn">문의하기</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- ========== PANEL : Logistics & Billing ============= -->
+    <!-- ==================================================== -->
+    <div class="sol-panel" id="panel-lnb" role="tabpanel">
+
+      <section class="section">
+        <div class="container">
+          <div class="sol-intro" style="margin-top:0">
+            <p class="sol-intro__name">Logistics &amp; Billing</p>
+            <h2 class="sol-intro__sub">통합 물류·정산 시스템</h2>
+            <p class="sol-intro__desc">
+              FMS, TMS, WMS, 하역, 운송, CY·CFS를 단일 플랫폼으로 통합해 운영·정산 데이터를 일원화합니다.<br />
+              폭넓은 대외 연계와 표준 인터페이스로 데이터 단절, 정산 오류, 이중청구를 줄입니다.
+            </p>
+          </div>
+
+          <div class="sol-spec">
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">대상 · 사용자</h3>
+              <div class="sol-spec__chips">
+                <span class="chip">물류·운송·창고 관리자</span>
+                <span class="chip">재무·정산·회계 담당</span>
+              </div>
+            </div>
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">연동시스템</h3>
+              <div class="sol-spec__chips">
+                <span class="chip">WMS</span><span class="chip">TMS</span><span class="chip">FMS</span>
+                <span class="chip">ERP</span><span class="chip">PG</span><span class="chip">TAX</span>
+              </div>
+            </div>
+            <div class="sol-spec__col">
+              <h3 class="sol-spec__title">제공 방식</h3>
+              <div class="sol-spec__chips">
+                <span class="chip chip--stack">On-Premise<span class="chip__sub">구축형 라이선스</span></span>
+                <span class="chip chip--stack">SaaS<span class="chip__sub">월구독형</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="sol-tinted">
+        <!-- 주요 기능 (2행 엇갈림 배치) -->
+        <section class="section feature">
+          <div class="container">
+            <h2 class="sol-title">주요 기능</h2>
+            <div class="feature__grid">
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M6 7.5v9"/><path d="M8.5 5H13a2.5 2.5 0 0 1 2.5 2.5V10"/><path d="M8.5 19H13a2.5 2.5 0 0 0 2.5-2.5V14"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">단일 플랫폼<br />데이터 일원화</h3>
+                  <p class="feature-card__body">FMS·TMS·WMS·하역·운송·CY/ CFS 통합 관리, 운영·정산 데이터 중앙 집중화</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="3" y1="21" x2="21" y2="3"/><polyline points="16 21 21 21 21 16"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="3" y1="3" x2="9" y2="9"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">폭넓은 대외 연계</h3>
+                  <p class="feature-card__body">선사·화주·정부기관 연계 자동화, Movement/E-Do 실시간 연동</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="9" y1="12" x2="21" y2="12"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">표준 인터페이스</h3>
+                  <p class="feature-card__body">OPEN API·ESB·웹서비스/웹크롤링 기반 스키마·코드셋·에러핸들링 공통화</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">사용자 편의성</h3>
+                  <p class="feature-card__body">내부/외부 포탈·모바일·SSO 지원, 역할 기반 업무 대시보드 제공</p>
+                </div>
+              </article>
+              <div class="feature__spacer" aria-hidden="true"></div>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">예외관리 및 모니터링</h3>
+                  <p class="feature-card__body">SLA 초과·오류 자동 탐지, 워크플로 재처리·통보 시스템 운영</p>
+                </div>
+              </article>
+              <article class="feature-card">
+                <span class="feature-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></span>
+                <div>
+                  <h3 class="feature-card__title">확장성</h3>
+                  <p class="feature-card__body">모듈형 아키텍처로 단계적 확장, 신규 채널·서비스 신속 추가</p>
+                </div>
+              </article>
+              <div class="feature__spacer" aria-hidden="true"></div>
+            </div>
+
+            <!-- 프로세스 : 7단계 2행 -->
+            <div class="process">
+              <div class="process__label">프로세스</div>
+              <span class="process__line"></span>
+              <div class="process__steps process__steps--wrap">
+                <div class="process-step"><span class="process-step__num">01</span><span class="process-step__label">주문/출고</span></div>
+                <div class="process-step"><span class="process-step__num">02</span><span class="process-step__label">배송</span></div>
+                <div class="process-step"><span class="process-step__num">03</span><span class="process-step__label">운송계획</span></div>
+                <div class="process-step"><span class="process-step__num">04</span><span class="process-step__label">청구/세금계산서</span></div>
+                <div class="process-step"><span class="process-step__num">05</span><span class="process-step__label">수납</span></div>
+                <div class="process-step"><span class="process-step__num">06</span><span class="process-step__label">정산/회계</span></div>
+                <div class="process-step"><span class="process-step__num">07</span><span class="process-step__label">미수관리</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 도입 효과 -->
+        <section class="section effect">
+          <div class="container">
+            <h2 class="sol-title">도입 효과</h2>
+            <div class="effect__grid">
+              <div class="effect__item"><p class="effect__num">축소</p><p class="effect__label">배차 리드타임 / 배송 정확도</p></div>
+              <span class="effect__divider"></span>
+              <div class="effect__item"><p class="effect__num">자동화</p><p class="effect__label">정산 처리</p></div>
+              <span class="effect__divider"></span>
+              <div class="effect__item"><p class="effect__num">탐지</p><p class="effect__label">이상 청구·미수</p></div>
+              <span class="effect__divider"></span>
+              <div class="effect__item"><p class="effect__num">제거</p><p class="effect__label">데이터 단절·이중청구</p></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 시스템 구성 -->
+        <section class="section sysmap">
+          <div class="container">
+            <h2 class="sol-title">시스템 구성</h2>
+            <div class="sysmap__grid">
+              <div class="sysmap__col">
+                <div class="sysmap__head">User UI</div>
+                <ul class="sysmap__body"><li>고객 포털</li><li>운영 콘솔</li><li>모바일</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">업무 서비스</div>
+                <ul class="sysmap__body"><li>주문/출고/배송 OMS</li><li>운송계획/실행 TMS</li><li>창고관리 WMS</li><li>운임/정산</li><li>청구/세금계산서</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">External 연계</div>
+                <ul class="sysmap__body"><li>선사</li><li>Movement</li><li>E-Do</li><li>화주</li><li>정부기관</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">연계 방식</div>
+                <ul class="sysmap__body"><li>OPEN API</li><li>ESB</li><li>웹서비스/웹크롤링</li></ul>
+              </div>
+              <div class="sysmap__col">
+                <div class="sysmap__head">AI Agent</div>
+                <ul class="sysmap__body"><li>ETA 예측</li><li>이상청구 탐지</li><li>물류 최적화(자동배차)</li></ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" style="padding-top:0">
+          <div class="container sol-cta">
+            <p class="sol-cta__text">물류 운영과 정산 흐름을 통합하는<br />플랫폼 구조를 함께 설계합니다.</p>
+            <a href="#contact" class="sol-cta__btn">문의하기</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer" id="contact">
+    <div class="footer__inner">
+      <span class="footer__logo"><img src="assets/logo.png" alt="이루다컴 iRUDA.com" /></span>
+      <div class="footer__info">
+        <span>상호명 : (주)이루다컴</span><span class="sep">|</span>
+        <span>대표 : 유신보</span><span class="sep">|</span>
+        <span>사업자등록정보 : 119-86-77618</span>
+        <br />
+        <span>주소 : 서울 금천구 가산디지털1로 30 에이스 하이엔드타워 10차 901-1호</span><span class="sep">|</span>
+        <span>TEL : 02-2622-8167</span><span class="sep">|</span>
+        <span>FAX : 02-2622-8169</span>
+        <span class="footer__copy">© IRUDACOM. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/solution.js"></script>
+</body>
+</html>

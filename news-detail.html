@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이루다컴 | iRUM News 상세</title>
+  <meta name="description" content="이루다컴의 최신 소식과 공지사항을 확인하세요." />
+
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/root.css" />
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/news.css" />
+</head>
+<body>
+
+  <!-- ============ Header ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo"><img src="assets/logo.png" alt="이루다컴 iRUDA.com" /></a>
+      <nav class="header__nav">
+        <a href="about.html">IRUDACOM</a>
+        <a href="solution.html">Solution</a>
+        <a href="business.html">Business</a>
+        <a href="news.html" aria-current="page">IRUM News</a>
+      </nav>
+      <a href="contact.html" class="btn btn--primary header__cta">문의하기</a>
+      <button type="button" class="header__toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav"><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== Mobile GNB ===== -->
+  <div class="mnav-overlay" data-nav-close hidden></div>
+  <nav class="mnav" id="mobileNav" aria-label="모바일 메뉴" aria-hidden="true">
+    <div class="mnav__head">
+      <a href="index.html" class="mnav__logo"><img src="assets/logo.png" alt="이루다컴 iRUDA.com" /></a>
+      <button type="button" class="mnav__close" aria-label="메뉴 닫기" data-nav-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <ul class="mnav__list">
+      <li><a href="about.html">IRUDACOM</a></li>
+      <li><a href="solution.html">Solution</a></li>
+      <li><a href="business.html">Business</a></li>
+      <li><a href="news.html" aria-current="page">IRUM News</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn--primary mnav__cta">문의하기</a>
+  </nav>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <!-- 페이지 헤드라인 -->
+        <header class="news-head">
+          <h1 class="news-head__title">iRUM News</h1>
+          <p class="news-head__desc">이루다컴의 최신 소식과 공지사항을 확인하세요.</p>
+        </header>
+
+        <!-- 탭 -->
+        <div class="tabs" role="tablist" aria-label="게시판 선택" style="margin-top:60px">
+          <a href="news.html" class="tabs__item is-active" role="tab" aria-selected="true">News</a>
+          <a href="#" class="tabs__item" role="tab" aria-selected="false">Notice</a>
+        </div>
+      </div>
+
+      <!-- 상세 -->
+      <article class="container--narrow detail" style="margin-top:60px">
+
+        <!-- 제목 -->
+        <header class="detail__head">
+          <h2 class="detail__title">제목 영역 입니다. 제목 영역 입니다. 제목 영역 입니다.</h2>
+          <div class="detail__meta">
+            <span>등록일 2026.06.28</span>
+            <span class="sep" aria-hidden="true"></span>
+            <span>작성자 관리자</span>
+            <span class="sep" aria-hidden="true"></span>
+            <span>조회수 128</span>
+          </div>
+        </header>
+
+        <!-- 본문 -->
+        <div class="detail__body">
+          <p>
+            본문 영역 입니다. 이루다컴은 차세대 구매 및 물류의 핵심이 될 SCM과 e-Commerce를 기반으로
+            고객사의 구매 및 물류 환경 선진화를 지원합니다. 본문 영역 입니다. 본문 영역 입니다.
+          </p>
+
+          <div class="detail__figure">
+            <span>이미지 영역</span>
+          </div>
+          <p class="detail__caption">이미지 설명 영역 입니다.</p>
+
+          <p>
+            <strong>소제목 영역 입니다.</strong><br />
+            본문 영역 입니다. 다양한 관련 분야 파트너사와의 전략적 제휴를 통해 최적의 E-BIZ 및 물류 솔루션을
+            제공하며, SCM 기술 컨설팅과 정보화 업무, 경영 분야 고도화를 함께 추진하고 있습니다.
+          </p>
+          <p>
+            본문 영역 입니다. 본문 영역 입니다. 본문 영역 입니다. 본문 영역 입니다.
+            언제나 고객의 Vision과 함께하는 전문 파트너, 이루다컴이 되겠습니다.
+          </p>
+        </div>
+
+        <!-- 첨부파일 -->
+        <div class="detail__files">
+          <a href="#" class="detail__file" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            첨부파일_영역입니다.pdf
+            <span class="sr-only">다운로드</span>
+          </a>
+        </div>
+
+        <!-- 이전글 / 다음글 -->
+        <nav class="detail__nav" aria-label="이전 다음 글">
+          <a href="#" class="detail__nav-item">
+            <span class="detail__nav-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+              이전글
+            </span>
+            <span class="detail__nav-title">이전 글 제목 영역 입니다. 이전 글 제목 영역 입니다.</span>
+            <span class="detail__nav-date">2026.06.27</span>
+          </a>
+          <a href="#" class="detail__nav-item">
+            <span class="detail__nav-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              다음글
+            </span>
+            <span class="detail__nav-title">다음 글 제목 영역 입니다. 다음 글 제목 영역 입니다.</span>
+            <span class="detail__nav-date">2026.06.29</span>
+          </a>
+        </nav>
+
+        <!-- 목록 -->
+        <div class="detail__actions">
+          <a href="news.html" class="btn btn--primary">목록으로</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer" id="contact">
+    <div class="footer__inner">
+      <span class="footer__logo"><img src="assets/logo.png" alt="이루다컴 iRUDA.com" /></span>
+      <div class="footer__info">
+        <span>상호명 : (주)이루다컴</span><span class="sep">|</span>
+        <span>대표 : 유신보</span><span class="sep">|</span>
+        <span>사업자등록정보 : 119-86-77618</span>
+        <br />
+        <span>주소 : 서울 금천구 가산디지털1로 30 에이스 하이엔드타워 10차 901-1호</span><span class="sep">|</span>
+        <span>TEL : 02-2622-8167</span><span class="sep">|</span>
+        <span>FAX : 02-2622-8169</span>
+        <span class="footer__copy">© IRUDACOM. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>

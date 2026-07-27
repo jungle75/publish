@@ -1,0 +1,89 @@
+// =============================================================
+// root.scss  →  css/root.css
+// 기초 시스템 : 이루다컴 메인 디자인 토큰(CSS 변수) + 기본 타이포
+// (브라우저 초기화는 reset.css 담당)
+// =============================================================
+@use 'variables' as v;
+@use 'mixins' as m;
+
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css');
+
+:root {
+  // ===== Brand navy =====
+  --navy-700: #{v.$navy-700};
+  --navy-500: #{v.$navy-500};
+  --navy-400: #{v.$navy-400};
+  --navy-200: #{v.$navy-200};
+  --navy-100: #{v.$navy-100};
+  --navy-50:  #{v.$navy-50};
+
+  // ===== Text =====
+  --text-primary:    #{v.$text-primary};
+  --text-secondary:  #{v.$text-secondary};
+  --text-tertiary:   #{v.$text-tertiary};
+  --text-quaternary: #{v.$text-quaternary};
+  --text-inverse:    #{v.$text-inverse};
+
+  // ===== Gray =====
+  --gray-0:   #{v.$gray-0};
+  --gray-50:  #{v.$gray-50};
+  --gray-100: #{v.$gray-100};
+  --gray-200: #{v.$gray-200};
+  --gray-300: #{v.$gray-300};
+  --gray-600: #{v.$gray-600};
+  --gray-700: #{v.$gray-700};
+  --gray-800: #{v.$gray-800};
+
+  // ===== Hero =====
+  --hero-navy:   #{v.$hero-navy};
+  --hero-shadow: #{v.$hero-shadow};
+
+  // ===== Typography (메인 디자인 스케일) =====
+  --font-base: #{v.$font-base};
+
+  --fs-hero: 72px;  --lh-hero: 1.2;  --ls-hero: -1px;   // Headline 01 - B
+  --fs-sec:  48px;  --lh-sec:  1.2;                     // Headline 03 - B (섹션 타이틀)
+  --fs-sh02: 28px;  --lh-sh02: 1.3;                     // Sub Head 02 - B
+  --fs-sh04: 24px;  --lh-sh04: 1.3;                     // Sub Head 04 - B
+  --fs-sh05: 22px;  --lh-sh05: 1.4;                     // Sub Head 05 - M
+  --fs-sh06: 20px;  --lh-sh06: 1.4;                     // Sub Head 06 - B (카드 타이틀)
+  --fs-sh08: 18px;  --lh-sh08: 1.5;                     // Sub Head 08 - R (서브카피)
+  --fs-b02:  16px;  --lh-b02:  1.5;                     // Body 02 - R (본문)
+  --fs-b04:  14px;  --lh-b04:  1.5;                     // Body 04 - R (보조)
+
+  // ===== Layout / Radius / Shadow =====
+  --container-max: #{v.$container-max};
+  --header-height: #{v.$header-height};
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 25px;
+  --radius-pill: 999px;
+  --shadow-card: 0 8px 24px rgba(2, 39, 83, 0.08);
+  --transition-base: 0.25s ease;
+}
+
+// ---------- 기본 타이포 ----------
+body {
+  font-family: var(--font-base);
+  font-size: var(--fs-b02);
+  line-height: var(--lh-b02);
+  font-weight: 400;
+  color: var(--text-tertiary);
+  background: var(--gray-0);
+}
+
+a { transition: color var(--transition-base); }
+
+h1, h2, h3, h4, h5, h6 { color: var(--text-primary); }
+
+// ---------- 접근성 유틸 ----------
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

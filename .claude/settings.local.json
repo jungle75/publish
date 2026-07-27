@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m http.server 8971)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8971/index.html)",
+      "Bash(py --version)",
+      "Bash(taskkill //F //IM node.exe)",
+      "Bash(node \"C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C-------------publish\\\\d9408cbd-4f48-4519-a1e0-fccc9cdb13cc\\\\scratchpad\\\\srv.js\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8971/business.html)",
+      "mcp__Figma__get_metadata",
+      "mcp__Figma__get_screenshot",
+      "mcp__Figma__get_design_context",
+      "Bash(node -e ' *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8971/about.html)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8971/index.html)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8971/assets/hero-a-bg.png)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8971/assets/hero-d.png)"
+    ]
+  }
+}

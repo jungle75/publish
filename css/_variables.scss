@@ -1,0 +1,47 @@
+// =============================================================
+// _variables.scss  —  이루다컴 메인 디자인 토큰 원본 (SCSS)
+// Figma "IRUDACOM_01_Main" 실제 적용값 기준 (navy 계열)
+// =============================================================
+
+// ---------- Brand navy ----------
+$navy-700: #022753; // 헤더 CTA, 진한 강조
+$navy-500: #0857b5; // 아이콘/카드 fill
+$navy-400: #307dd8; // 동심원 내측 라인
+$navy-200: #9bc9ff; // 동심원 중간 라인
+$navy-100: #c7e1ff; // 동심원 외곽 라인 / CTA 그라데이션
+$navy-50:  #e6f1ff; // 연한 카드 배경
+
+// ---------- Text ----------
+$text-primary:    #22262c;
+$text-secondary:  #3b4048;
+$text-tertiary:   #5e6671;
+$text-quaternary: #aeb6c1;
+$text-inverse:    #ffffff;
+
+// ---------- Gray ----------
+$gray-0:   #ffffff;
+$gray-50:  #eff3f7;
+$gray-100: #e0e8f2;
+$gray-200: #cbd4df;
+$gray-300: #aeb6c1;
+$gray-600: #3b4048;
+$gray-700: #22262c;
+$gray-800: #0f1215;
+
+// ---------- Hero (key visual) ----------
+$hero-navy:    #0d1b45; // 박스 오버레이 baseline (rgba(13,27,69,.92))
+$hero-shadow:  #010413; // 좌측 그라데이션 딥
+
+// ---------- Typography ----------
+$font-base: "Pretendard", "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+
+// ---------- Layout ----------
+$container-max: 1200px;
+$container-max-header: 1400px;
+$header-height: 64px;
+
+// ---------- Breakpoints ----------
+$bp-desktop: 1280px;
+$bp-tablet:  1024px;
+$bp-mobile:  768px;
+$bp-small:   480px;

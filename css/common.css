@@ -1,0 +1,223 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: var(--fs-b02);
+  line-height: 1.4;
+  font-weight: 600;
+  padding: 8px 24px;
+  border-radius: var(--radius-pill);
+  transition: background var(--transition-base), color var(--transition-base), border-color var(--transition-base);
+}
+.btn--primary {
+  background: var(--navy-700);
+  color: var(--text-inverse);
+}
+.btn--primary:hover {
+  background: var(--navy-500);
+}
+.btn--ghost {
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--gray-200);
+}
+.btn--ghost:hover {
+  border-color: var(--navy-500);
+  color: var(--navy-500);
+}
+
+.btn-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--gray-50);
+  color: var(--navy-700);
+  transition: background var(--transition-base), color var(--transition-base), transform var(--transition-base);
+}
+.btn-circle:hover {
+  background: var(--navy-500);
+  color: #fff;
+  transform: translateX(4px);
+}
+.btn-circle svg {
+  width: 24px;
+  height: 24px;
+}
+@media (max-width: 768px) {
+  .btn-circle {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.section-head__title {
+  font-size: var(--fs-sec);
+  line-height: var(--lh-sec);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+@media (max-width: 768px) {
+  .section-head__title {
+    font-size: 34px;
+  }
+}
+.section-head__subtitle {
+  margin-top: 8px;
+  font-size: var(--fs-sh08);
+  line-height: var(--lh-sh08);
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+.section-head--center {
+  text-align: center;
+}
+
+.icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.icon-wrap--square {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  background: var(--navy-500);
+  color: #fff;
+}
+.icon-wrap--square svg {
+  width: 44px;
+  height: 44px;
+}
+.icon-wrap--circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--gray-0);
+  color: var(--navy-500);
+}
+.icon-wrap--circle svg {
+  width: 34px;
+  height: 34px;
+}
+
+.card {
+  background: var(--gray-0);
+  border-radius: var(--radius-lg);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+.card--soft {
+  background: var(--navy-50);
+}
+.card--navy {
+  background: var(--navy-500);
+  color: var(--text-inverse);
+}
+.card--shadow {
+  box-shadow: var(--shadow-card);
+}
+.card--hover:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-card);
+}
+
+.tabs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 8px;
+  margin-inline: auto;
+  width: fit-content;
+  max-width: 100%;
+  background: var(--gray-0);
+  border-radius: 50px;
+  filter: drop-shadow(0 0 7.5px rgba(8, 87, 181, 0.3));
+}
+@media (max-width: 1024px) {
+  .tabs {
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 36px;
+  }
+}
+.tabs.type2 {
+  background-color: var(--gray-50);
+  filter: none;
+}
+.tabs__item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 20px;
+  border-radius: 50px;
+  font-size: var(--fs-sh06);
+  line-height: var(--lh-sh06);
+  font-weight: 700;
+  color: var(--text-quaternary);
+  white-space: nowrap;
+  transition: background var(--transition-base), color var(--transition-base);
+}
+.tabs__item:hover {
+  color: var(--navy-500);
+}
+.tabs__item.is-active {
+  background: var(--navy-500);
+  color: var(--text-inverse);
+}
+@media (max-width: 768px) {
+  .tabs__item {
+    padding: 10px 14px;
+    font-size: 15px;
+  }
+}
+
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.line-clamp {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: var(--line, 2);
+  line-clamp: var(--line, 2);
+  overflow: hidden;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.line-clamp-4 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  overflow: hidden;
+  white-space: normal;
+  word-break: break-word;
+}

@@ -1,0 +1,216 @@
+// =============================================================
+// contact.scss  →  css/contact.css
+// 문의하기 페이지 전용 : 헤드라인 / 기업정보 폼 / 동의 / 등록
+// =============================================================
+@use 'variables' as v;
+@use 'mixins' as m;
+
+// 폼 전용 컨테이너 (880px)
+.container--form {
+  width: 100%;
+  max-width: 880px;
+  margin-inline: auto;
+  padding-inline: 24px;
+  @include m.respond(mobile) { padding-inline: 20px; }
+}
+
+// =========================================================
+// 페이지 헤드라인
+// =========================================================
+.contact-head {
+  text-align: center;
+
+  &__title {
+    font-size: var(--fs-sec);
+    line-height: var(--lh-sec);
+    font-weight: 700;
+    color: var(--gray-800);
+    @include m.respond(mobile) { font-size: 32px; }
+  }
+
+  &__desc {
+    margin-top: 20px;
+    font-size: var(--fs-sh08);
+    line-height: var(--lh-sh08);
+    color: var(--text-primary);
+    @include m.respond(mobile) { font-size: 15px; }
+  }
+}
+
+// =========================================================
+// 폼 블록
+// =========================================================
+.form-block {
+  & + & { margin-top: 60px; }
+
+  &__title {
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--gray-600);
+    font-size: var(--fs-sh05);
+    line-height: var(--lh-sh05);
+    font-weight: 500;
+    color: var(--text-primary);
+    @include m.respond(mobile) { font-size: 19px; }
+  }
+
+  &__body {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+// 2열 행
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px 80px;
+
+  @include m.respond(tablet) { grid-template-columns: 1fr; gap: 12px; }
+
+  &--full { grid-template-columns: 1fr; }
+}
+
+// 개별 필드
+.field {
+  display: flex;
+  align-items: center;
+  gap: 0;
+
+  @include m.respond(mobile) { align-items: flex-start; flex-direction: column; gap: 6px; }
+
+  &--textarea { align-items: flex-start; }
+
+  &__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+    width: 100px;
+    height: 44px;
+    font-size: var(--fs-b02);
+    line-height: var(--lh-b02);
+    font-weight: 500;
+    letter-spacing: -0.16px;
+    color: var(--text-secondary);
+
+    @include m.respond(mobile) { width: auto; height: auto; }
+  }
+
+  &__req {
+    color: #f2473d;
+    font-weight: 500;
+  }
+
+  &__control {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+// 입력 요소
+.input,
+.textarea {
+  width: 100%;
+  padding: 11.5px 10px;
+  border: 1px solid var(--gray-300);
+  border-radius: 8px;
+  background: var(--gray-0);
+  font-family: inherit;
+  font-size: var(--fs-b02);
+  line-height: var(--lh-b02);
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color var(--transition-base);
+
+  &::placeholder { color: var(--text-quaternary); }
+  &:focus { border-color: var(--navy-500); }
+}
+
+.input { height: 44px; }
+
+.textarea {
+  height: 132px;
+  resize: vertical;
+}
+
+// =========================================================
+// 동의 영역
+// =========================================================
+.agree {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  &__check {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: var(--fs-b02);
+    line-height: var(--lh-b02);
+    font-weight: 500;
+    letter-spacing: -0.16px;
+    color: var(--text-secondary);
+    cursor: pointer;
+
+    input { position: absolute; opacity: 0; width: 0; height: 0; }
+
+    // 커스텀 체크박스
+    .box {
+      @include m.flex-center;
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      border: 1px solid var(--gray-300);
+      border-radius: 6px;
+      background: var(--gray-0);
+      transition: background var(--transition-base), border-color var(--transition-base);
+
+      svg { width: 16px; height: 16px; color: transparent; transition: color var(--transition-base); }
+    }
+
+    input:checked + .box {
+      background: var(--navy-500);
+      border-color: var(--navy-500);
+      svg { color: #fff; }
+    }
+
+    input:focus-visible + .box { box-shadow: 0 0 0 3px var(--navy-50); }
+  }
+
+  &__link {
+    flex-shrink: 0;
+    font-size: var(--fs-b04);
+    line-height: var(--lh-b04);
+    color: var(--text-tertiary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    &:hover { color: var(--navy-500); }
+  }
+}
+
+// =========================================================
+// 등록 버튼
+// =========================================================
+.form-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+.btn-submit {
+  width: 120px;
+  height: 48px;
+  border-radius: 8px;
+  background: var(--navy-500);
+  color: var(--text-inverse);
+  font-size: var(--fs-b02);
+  line-height: var(--lh-b02);
+  font-weight: 500;
+  letter-spacing: -0.16px;
+  transition: background var(--transition-base);
+  &:hover { background: var(--navy-700); }
+}
