@@ -206,6 +206,19 @@ body {
   min-height: 640px;
   overflow: hidden;
   background: radial-gradient(120% 90% at 68% 42%, #0e2a6e 0%, #081538 38%, var(--deep) 78%);
+
+  // 하단을 --deep으로 균일하게 페이드 → 아래 bridge와 이음새 없이 연결
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 40%;
+    z-index: 4;
+    pointer-events: none;
+    background: linear-gradient(180deg, rgba(3, 8, 23, 0) 0%, var(--deep) 82%);
+  }
 }
 // 전기회로 트레이스 + 반짝이는 스파크
 .kv-circuit {
@@ -384,22 +397,22 @@ body {
 .bridge {
   height: 26vh;
   min-height: 180px;
-  background: linear-gradient(180deg, var(--deep) 0%, #0d1f4d 30%, #b9c8ea 78%, var(--light) 100%);
+  background: linear-gradient(180deg, var(--deep) 0%, var(--deep) 8%, #0d1f4d 34%, #6f8fc8 66%, #b9c8ea 82%, var(--light) 100%);
   position: relative;
   overflow: hidden;
 }
-.bridge::before {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: -40%;
-  transform: translateX(-50%);
-  width: 70vw;
-  height: 80%;
-  border-radius: 50%;
-  background: radial-gradient(closest-side, rgba(70, 130, 255, 0.35), transparent 70%);
-  filter: blur(10px);
-}
+// .bridge::before {
+//   content: "";
+//   position: absolute;
+//   left: 50%;
+//   top: -40%;
+//   transform: translateX(-50%);
+//   width: 70vw;
+//   height: 80%;
+//   border-radius: 50%;
+//   background: radial-gradient(closest-side, rgba(70, 130, 255, 0.35), transparent 70%);
+//   filter: blur(10px);
+// }
 
 // ---------- About ----------
 .about {

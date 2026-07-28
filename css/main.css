@@ -42,10 +42,10 @@ body {
   height: 26px;
   width: auto;
   display: block;
-  /* 투명 헤더(다크 히어로 위)에선 흰색, 스크롤 시 원래 네이비 */
   filter: brightness(0) invert(1);
   transition: filter 0.4s ease;
 }
+
 .main-header.scrolled .logo img {
   filter: none;
 }
@@ -187,6 +187,7 @@ body {
   display: inline-flex;
   align-items: center;
 }
+
 .mnav__logo img {
   height: 24px;
   width: auto;
@@ -257,8 +258,18 @@ body {
   overflow: hidden;
   background: radial-gradient(120% 90% at 68% 42%, #0e2a6e 0%, #081538 38%, var(--deep) 78%);
 }
+.hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 40%;
+  z-index: 4;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(3, 8, 23, 0) 0%, var(--deep) 82%);
+}
 
-/* 전기회로 트레이스 + 반짝이는 스파크 */
 .kv-circuit {
   position: absolute;
   inset: 0;
@@ -273,21 +284,38 @@ body {
   stroke-dasharray: 3 9;
   animation: circuit-flow 3s linear infinite;
 }
-@keyframes circuit-flow { to { stroke-dashoffset: -48; } }
 .kv-circuit__sparks circle {
   filter: drop-shadow(0 0 4px rgba(120, 180, 255, 0.9));
   animation: spark-twinkle 2.4s ease-in-out infinite;
 }
-@keyframes spark-twinkle {
-  0%, 100% { opacity: 0.12; }
-  50% { opacity: 1; }
+.kv-circuit__sparks circle:nth-child(3n) {
+  animation-duration: 3.2s;
+  animation-delay: -0.6s;
 }
-.kv-circuit__sparks circle:nth-child(3n)   { animation-duration: 3.2s; animation-delay: -0.6s; }
-.kv-circuit__sparks circle:nth-child(3n+1) { animation-duration: 1.8s; animation-delay: -1.2s; }
-.kv-circuit__sparks circle:nth-child(4n)   { animation-delay: -0.3s; }
-.kv-circuit__sparks circle:nth-child(5n)   { animation-delay: -1.9s; }
+.kv-circuit__sparks circle:nth-child(3n+1) {
+  animation-duration: 1.8s;
+  animation-delay: -1.2s;
+}
+.kv-circuit__sparks circle:nth-child(4n) {
+  animation-delay: -0.3s;
+}
+.kv-circuit__sparks circle:nth-child(5n) {
+  animation-delay: -1.9s;
+}
 
-/* Key Visual : 완성 렌더 이미지 (우측 축소 + screen 블렌드 + 플로팅) */
+@keyframes circuit-flow {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+@keyframes spark-twinkle {
+  0%, 100% {
+    opacity: 0.12;
+  }
+  50% {
+    opacity: 1;
+  }
+}
 .hero-kv {
   position: absolute;
   inset: 0;
@@ -299,32 +327,35 @@ body {
   right: 1%;
   transform: translateY(-50%);
   width: 80%;
-  aspect-ratio: 1452 / 660;
-  background: url("../assets/hero-cube.png") center / contain no-repeat;
+  aspect-ratio: 1452/660;
+  background: url("../assets/hero-cube.png") center/contain no-repeat;
   mix-blend-mode: screen;
-  /* 가장자리를 부드럽게 페이드아웃 → 이미지 경계 제거 */
-  -webkit-mask-image:
-    linear-gradient(to right, transparent 0%, #000 13%, #000 87%, transparent 100%),
-    linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 13%, #000 87%, transparent 100%), linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
   -webkit-mask-composite: source-in;
-  mask-image:
-    linear-gradient(to right, transparent 0%, #000 13%, #000 87%, transparent 100%),
-    linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 13%, #000 87%, transparent 100%), linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
   mask-composite: intersect;
   animation: kv-float 7s ease-in-out infinite;
   will-change: transform;
 }
+
 @keyframes kv-float {
-  0%, 100% { transform: translateY(-50%); }
-  50% { transform: translateY(calc(-50% - 12px)); }
+  0%, 100% {
+    transform: translateY(-50%);
+  }
+  50% {
+    transform: translateY(calc(-50% - 12px));
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .hero-kv__img,
   .kv-circuit__traces polyline,
-  .kv-circuit__sparks circle { animation: none; }
-  .kv-circuit__sparks circle { opacity: 0.5; }
+  .kv-circuit__sparks circle {
+    animation: none;
+  }
+  .kv-circuit__sparks circle {
+    opacity: 0.5;
+  }
 }
-
 .hero-scrim {
   position: absolute;
   inset: 0;
@@ -471,22 +502,9 @@ body {
 .bridge {
   height: 26vh;
   min-height: 180px;
-  background: linear-gradient(180deg, var(--deep) 0%, #0d1f4d 30%, #b9c8ea 78%, var(--light) 100%);
+  background: linear-gradient(180deg, var(--deep) 0%, var(--deep) 8%, #0d1f4d 34%, #6f8fc8 66%, #b9c8ea 82%, var(--light) 100%);
   position: relative;
   overflow: hidden;
-}
-
-.bridge::before {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: -40%;
-  transform: translateX(-50%);
-  width: 70vw;
-  height: 80%;
-  border-radius: 50%;
-  background: radial-gradient(closest-side, rgba(70, 130, 255, 0.35), transparent 70%);
-  filter: blur(10px);
 }
 
 .about {
@@ -582,6 +600,7 @@ body {
   display: inline-flex;
   align-items: center;
 }
+
 .main-footer .logo-f img {
   height: 24px;
   width: auto;
