@@ -15,7 +15,7 @@
 
   <!-- ============ Header ============ -->
   <header class="main-header" id="mainHeader">
-    <a href="index.html" class="logo">iRUDA<em>com</em><span class="dot">.</span></a>
+    <a href="index.html" class="logo"><img src="assets/logo.png" alt="이루다컴 iRUDA.com" /></a>
     <nav class="main-nav">
       <a href="about.html">IRUDACOM</a>
       <a href="solution.html">Solution</a>
@@ -30,7 +30,7 @@
   <div class="mnav-overlay" data-nav-close hidden></div>
   <nav class="mnav" id="mobileNav" aria-label="모바일 메뉴" aria-hidden="true">
     <div class="mnav__head">
-      <a href="index.html" class="mnav__logo">iRUDA<em>com</em><span class="dot">.</span></a>
+      <a href="index.html" class="mnav__logo"><img src="assets/logo.png" alt="이루다컴 iRUDA.com" /></a>
       <button type="button" class="mnav__close" aria-label="메뉴 닫기" data-nav-close>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
@@ -46,32 +46,45 @@
 
   <!-- ============ Hero : 풀스크린 키비주얼 + 4종 카피 롤링 ============ -->
   <section class="hero" aria-label="메인 히어로">
-    <canvas id="grid-canvas"></canvas>
+    <!-- 전기회로 트레이스 + 반짝이는 스파크 (큐브 주변) -->
+    <div class="kv-circuit" aria-hidden="true">
+      <svg viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice" fill="none">
+        <g class="kv-circuit__traces" stroke="rgba(90,150,255,0.28)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="120,520 300,520 300,360 520,360"/>
+          <polyline points="940,120 760,120 760,240 600,240"/>
+          <polyline points="60,180 240,180 240,300"/>
+          <polyline points="980,420 820,420 820,300 680,300"/>
+          <polyline points="460,560 460,460 620,460 620,520 820,520"/>
+          <polyline points="720,80 720,180 860,180"/>
+        </g>
+        <g class="kv-circuit__sparks" fill="#9cc4ff">
+          <circle cx="300" cy="360" r="2.6"/>
+          <circle cx="520" cy="360" r="2.2"/>
+          <circle cx="760" cy="120" r="2.8"/>
+          <circle cx="600" cy="240" r="2.2"/>
+          <circle cx="240" cy="300" r="2.4"/>
+          <circle cx="820" cy="300" r="2.6"/>
+          <circle cx="680" cy="300" r="2.2"/>
+          <circle cx="460" cy="460" r="2.8"/>
+          <circle cx="620" cy="520" r="2.2"/>
+          <circle cx="820" cy="520" r="2.6"/>
+          <circle cx="140" cy="240" r="2.2"/>
+          <circle cx="900" cy="200" r="2.6"/>
+          <circle cx="700" cy="420" r="2.4"/>
+          <circle cx="520" cy="120" r="2.2"/>
+          <circle cx="380" cy="520" r="2.4"/>
+          <circle cx="880" cy="360" r="2.8"/>
+          <circle cx="560" cy="340" r="2"/>
+          <circle cx="660" cy="180" r="2.4"/>
+          <circle cx="860" cy="180" r="2.2"/>
+          <circle cx="240" cy="180" r="2"/>
+        </g>
+      </svg>
+    </div>
 
-    <div class="cube-field" id="cubeField">
-      <div class="halo" style="left:58%;top:26%;width:560px;height:560px;"></div>
-
-      <div class="cube main" style="--s:190px;left:63%;top:30%;animation-delay:0s;">
-        <div class="cube-inner">
-          <i class="f"></i><i class="b"></i><i class="r"></i><i class="l"></i><i class="t"></i><i class="d"></i>
-          <span class="brand">iRUDAcom</span>
-        </div>
-      </div>
-      <div class="cube" style="--s:90px;left:50%;top:14%;animation-delay:-2s;">
-        <div class="cube-inner"><i class="f"></i><i class="b"></i><i class="r"></i><i class="l"></i><i class="t"></i><i class="d"></i></div>
-      </div>
-      <div class="cube" style="--s:70px;left:83%;top:12%;animation-delay:-4s;">
-        <div class="cube-inner"><i class="f"></i><i class="b"></i><i class="r"></i><i class="l"></i><i class="t"></i><i class="d"></i></div>
-      </div>
-      <div class="cube" style="--s:110px;left:87%;top:46%;animation-delay:-1s;">
-        <div class="cube-inner"><i class="f"></i><i class="b"></i><i class="r"></i><i class="l"></i><i class="t"></i><i class="d"></i></div>
-      </div>
-      <div class="cube" style="--s:80px;left:55%;top:66%;animation-delay:-3.2s;">
-        <div class="cube-inner"><i class="f"></i><i class="b"></i><i class="r"></i><i class="l"></i><i class="t"></i><i class="d"></i></div>
-      </div>
-      <div class="cube" style="--s:56px;left:74%;top:74%;animation-delay:-5s;">
-        <div class="cube-inner"><i class="f"></i><i class="b"></i><i class="r"></i><i class="l"></i><i class="t"></i><i class="d"></i></div>
-      </div>
+    <!-- Key Visual : 완성 렌더 이미지 (우측 축소 + screen 블렌드 + 플로팅) -->
+    <div class="hero-kv">
+      <div class="hero-kv__img"></div>
     </div>
 
     <div class="hero-scrim"></div>
@@ -125,7 +138,7 @@
 
   <!-- ============ Footer ============ -->
   <footer class="main-footer">
-    <div class="logo-f">iRUDA<em>com</em></div>
+    <div class="logo-f"><img src="assets/logo.png" alt="이루다컴 iRUDA.com" /></div>
     <div class="info">
       상호명 : (주)이루다컴<span class="sep">|</span>대표 : 유선보<span class="sep">|</span>사업자등록정보 : 119-86-77618<br />
       주소 : 서울 금천구 가산디지털1로 30 에이스 하이엔드타워 10차 901-1호<span class="sep">|</span>TEL : 02-2622-8167<span class="sep">|</span>FAX : 02-2622-8169<br />

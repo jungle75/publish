@@ -14,50 +14,7 @@
     }, { passive: true });
   }
 
-  // perspective grid + drifting particles on canvas
-  var cv = document.getElementById('grid-canvas');
-  if (cv) {
-    var ctx = cv.getContext('2d');
-    var W, H, t = 0;
-    var parts = Array.from({ length: 70 }, function () {
-      return { x: Math.random(), y: Math.random(), r: Math.random() * 1.6 + 0.4, v: Math.random() * 0.0006 + 0.0002 };
-    });
-    var resize = function () { W = cv.width = innerWidth; H = cv.height = innerHeight; };
-    addEventListener('resize', resize);
-    resize();
-
-    (function draw() {
-      ctx.clearRect(0, 0, W, H);
-      var horizon = H * 0.55, rows = 14, cols = 26;
-      ctx.lineWidth = 1;
-      for (var i = 0; i <= rows; i++) {
-        var p = i / rows, y = horizon + (H - horizon) * Math.pow(p, 1.8);
-        ctx.strokeStyle = 'rgba(60,120,255,' + (0.03 + p * 0.10) + ')';
-        ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
-      }
-      for (var j = 0; j <= cols; j++) {
-        var x0 = (j / cols) * W;
-        var x1 = W / 2 + (x0 - W / 2) * 3.2;
-        ctx.strokeStyle = 'rgba(60,120,255,0.06)';
-        ctx.beginPath(); ctx.moveTo(x0, horizon); ctx.lineTo(x1, H); ctx.stroke();
-      }
-      var py = horizon + (H - horizon) * Math.pow((t * 0.25) % 1, 1.8);
-      var g = ctx.createLinearGradient(0, py - 40, 0, py + 40);
-      g.addColorStop(0, 'rgba(90,150,255,0)');
-      g.addColorStop(0.5, 'rgba(90,150,255,.18)');
-      g.addColorStop(1, 'rgba(90,150,255,0)');
-      ctx.fillStyle = g; ctx.fillRect(0, py - 40, W, 80);
-      for (var k = 0; k < parts.length; k++) {
-        var pt = parts[k];
-        pt.y -= pt.v; if (pt.y < 0) pt.y = 1;
-        var a = 0.18 + 0.5 * Math.abs(Math.sin((pt.x + pt.y) * 9 + t * 2));
-        ctx.fillStyle = 'rgba(140,190,255,' + a + ')';
-        ctx.beginPath(); ctx.arc(pt.x * W, pt.y * H, pt.r, 0, 7); ctx.fill();
-      }
-      t += 0.004;
-      requestAnimationFrame(draw);
-    })();
-  }
+  // Hero Key Visual : 완성 렌더 이미지(hero-cube.png) + CSS 줌 모션 → JS 불필요
 
   // ---------- Hero 4종 카피 롤링 ----------
   var slides = document.querySelectorAll('.hero-slide');
