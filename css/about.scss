@@ -378,6 +378,7 @@
     }
     &-deco--sm { right: 120px; top: 150px; svg { width: 44px; height: 44px; opacity: 0.7; } }
     &-deco--xs { right: 40px; top: 180px; svg { width: 30px; height: 30px; opacity: 0.55; } }
+    @include m.respond(tablet) {display: none;}
   }
 }
 
@@ -398,7 +399,8 @@
   &__grid {
     margin-top: 44px;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);    
+    @include m.respond(tablet) { grid-template-columns: repeat(2, 1fr); gap: 24px; }
     @include m.respond(mobile) { grid-template-columns: 1fr; gap: 32px; }
   }
 
